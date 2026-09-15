@@ -1,4 +1,4 @@
-# NextFlat 🏠❤️
+# NextFlat
 
 > Plataforma de matching inmobiliario inspirada en Tinder. Conectamos inquilinos y propietarios mediante un sistema de doble confirmación (Match).
 
@@ -6,13 +6,13 @@
 
 ---
 
-## 📋 Descripción del Proyecto
+## Descripción del Proyecto
 
 NextFlat es una plataforma donde el propietario publica su piso y el inquilino hace swipe. Solo se genera contacto cuando **ambas partes confirman su interés** (match). Inspirado en la dinámica visual de Tinder aplicada al sector inmobiliario.
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 | Capa | Tecnología | Descripción |
 |------|-----------|-------------|
@@ -25,7 +25,7 @@ NextFlat es una plataforma donde el propietario publica su piso y el inquilino h
 
 ---
 
-## 📋 Prerrequisitos
+## Prerrequisitos
 
 Asegúrate de tener instalado lo siguiente antes de ejecutar el proyecto:
 
@@ -37,7 +37,7 @@ Asegúrate de tener instalado lo siguiente antes de ejecutar el proyecto:
 
 ---
 
-## 🚀 Instalación y Despliegue Local
+## Instalación y Despliegue Local
 
 ### 1. Clonar el repositorio
 
@@ -131,7 +131,7 @@ npm run dev
 
 ---
 
-## 🗂️ Jerarquía de Archivos
+## Jerarquía de Archivos
 
 ### Backend (Spring Boot)
 
@@ -249,7 +249,7 @@ frontend/
 
 ---
 
-## 🌱 Flujo de Trabajo Git
+## Flujo de Trabajo Git
 
 ### Ramas principales
 
@@ -317,7 +317,7 @@ git push origin develop                           # Subir el código integrado a
 
 ## 🔗 Enlaces del Proyecto
 
-- 📋 [Tablero Trello](https://trello.com/invite/b/699f3e06e323b1ae66595881/ATTI42184610c24206d97aaf03add4ab81eaEECD7DC6/tablero-taes)
+- [Tablero Trello](https://trello.com/invite/b/699f3e06e323b1ae66595881/ATTI42184610c24206d97aaf03add4ab81eaEECD7DC6/tablero-taes)
 
 ---
 
